@@ -19,5 +19,5 @@ vim.api.nvim_create_autocmd("FileType", {
   callback = function() vim.bo.commentstring = "# %s" end,
 })
 
--- Macaulay2
-vim.filetype.add({ extension = { m2 = "Macaulay2" } })
+-- Exotic file types
+vim.filetype.add({ extension = { m2 = "Macaulay2", sage = "python" } })
